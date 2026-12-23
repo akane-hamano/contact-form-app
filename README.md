@@ -228,7 +228,7 @@ sail artisan migrate:fresh --seed
 - GET・/api/v1/contacts・お問い合わせ一覧（検索・ページネーション付き）・不要
 - GET・/api/v1/contacts/{contact}・お問い合わせ詳細（カテゴリ・タグ含む）・不要
 - POST・/api/v1/contacts・お問い合わせ新規作成・不要
-- PUT・/api/v1/contacts/{contact}・お問い合わせ更新
+- PUT・/api/v1/contacts/{contact}・お問い合わせ更新・不要
 - DELETE・/api/v1/contacts{contact}・お問い合わせ削除・不要
 
 ## 開発環境URL
